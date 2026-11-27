@@ -5,6 +5,7 @@ date: "2026-10-07"
 category: ax
 series: nanobot
 series_order: 4
+image: /assets/img/ax-nanobot-telegram-openai-data-sharing.webp
 ---
 
 ## 왜 Telegram인가

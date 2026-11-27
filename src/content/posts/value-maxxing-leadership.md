@@ -4,6 +4,7 @@ description: "토큰을 지원했으니 성과를 보여달라고 합니다. 많
 date: "2026-10-27"
 category: ax
 aftertaste: "토큰을 아끼는 법보다, 더 많은 일을 가져와야"
+image: /assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png
 draft: false
 ---
 

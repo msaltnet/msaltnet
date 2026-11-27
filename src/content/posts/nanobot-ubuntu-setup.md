@@ -5,6 +5,7 @@ date: "2026-10-04"
 category: ax
 series: nanobot
 series_order: 3
+image: /assets/img/ax-nanobot-ubuntu-setup-raspberry-pi.webp
 ---
 
 ## Ubuntu 22.04 설치

@@ -4,6 +4,7 @@ description: "에이전트 부대를 꾸리고 일을 확장하면서, 사람의
 date: "2026-10-30"
 category: ax
 aftertaste: "응 선생님만큼 유명하지 않지만, 살포시 묻어가 봅니다"
+image: /assets/img/ax-ai-is-scale-andrew-ng-interview-thread.png
 draft: false
 ---
 

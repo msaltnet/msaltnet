@@ -4,6 +4,7 @@ description: "에이전트가 만들고 고치고 심사하는 시대, 우리는
 date: "2026-11-04"
 category: ax
 aftertaste: "아무리 그래도 요즘은 그냥 포기하고 싶기도..."
+image: /assets/img/ax-cognitive-surrender-human-surrender-threads-cognitive-surrender.png
 draft: false
 ---
 

@@ -5,6 +5,7 @@ date: "2026-09-28"
 category: ax
 series: nanobot
 series_order: 1
+image: /assets/img/ax-nanobot-requirements-first-nanobot-readme.webp
 ---
 
 ## 예상보다 빨리 다가온 흐름
