@@ -13,11 +13,11 @@
     "src": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-1600.webp",
     "mobile": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-800.webp",
     "social": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-social.jpg",
-    "width": 1280,
-    "height": 720,
+    "width": 1024,
+    "height": 768,
     "mobile_width": 800,
-    "original_bytes": 551354,
-    "optimized_bytes": 49288
+    "original_bytes": 433873,
+    "optimized_bytes": 40390
   },
   "/assets/img/ax-ax-notes-app-requirements-first-image-1.webp": {
     "src": "/assets/img/optimized/ax-ax-notes-app-requirements-first-image-1-webp-1600.webp",

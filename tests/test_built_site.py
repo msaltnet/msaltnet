@@ -1,8 +1,8 @@
 from html.parser import HTMLParser
 from pathlib import Path
-import re
 import unittest
 
+from posts import posts
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
@@ -62,18 +62,22 @@ class BuiltSiteTest(unittest.TestCase):
         self.assertIn("젊은 시인에게 주는 충고", text)
         self.assertIn("때때로 검색과 댓글의 성급한 해답 말고", text)
 
-    def test_home_shows_five_image_cards_then_ten_older_posts(self):
+    def test_home_shows_the_latest_fifteen_posts_in_one_list(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
-        self.assertNotIn("가끔 적는 생각", html)
         section = html.split('id="article"', 1)[1].split("</section>", 1)[0]
-        cards, older = section.split("지난 글", 1)
-        # The five newest posts are cards; a post without an image gets a text-only card.
-        links = re.findall(r'<a class="(latest-card[^"]*)"', cards)
-        self.assertEqual(len(links), 5)
-        self.assertEqual(cards.count('class="latest-card-image"'), sum('latest-card--image' in c for c in links))
-        self.assertGreaterEqual(cards.count('class="latest-card-image"'), 1)
-        self.assertIn("/assets/img/optimized/give-and-take-png-", cards)
-        self.assertEqual(older.count('href="/article/'), 10)
+        self.assertIn('id="article-title" class="section-kicker">최근 글</h2>', section)
+        self.assertEqual(section.count('class="article-list"'), 1)
+        article_list = Document(section.split('class="article-list">', 1)[1])
+        latest = sorted(posts(), key=lambda post: post.date, reverse=True)[:15]
+        self.assertEqual(
+            [link["href"] for link in article_list.links],
+            [f"/article/{post.slug}/" for post in latest],
+        )
+        self.assertEqual(len(Document(section).links), len(article_list.links))
+        self.assertTrue(any(
+            image.get("class") == "article-list-thumbnail"
+            for image in article_list.images
+        ))
 
     def test_home_uses_hero_image_for_large_social_preview(self):
         meta_by_property = {
