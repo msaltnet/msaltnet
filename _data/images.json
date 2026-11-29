@@ -9,6 +9,16 @@
     "original_bytes": 432817,
     "optimized_bytes": 80984
   },
+  "/assets/img/ax-app-crew-shoulder-to-shoulder.png": {
+    "src": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-800.webp",
+    "social": "/assets/img/optimized/ax-app-crew-shoulder-to-shoulder-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 433873,
+    "optimized_bytes": 40390
+  },
   "/assets/img/ax-ax-notes-app-requirements-first-image-1.webp": {
     "src": "/assets/img/optimized/ax-ax-notes-app-requirements-first-image-1-webp-1600.webp",
     "mobile": "/assets/img/optimized/ax-ax-notes-app-requirements-first-image-1-webp-800.webp",

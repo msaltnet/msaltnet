@@ -5,6 +5,7 @@ last_modified_at: "2026-08-17T18:26:31+09:00"
 description: "회사에서 하는 일도 AX이고 개인 프로젝트도 AX, 일상도 AX 그 와중에 휴가까지 AX!"
 category: ax
 sidebar_feature: false
+image: /assets/img/prado.png
 ---
 
 한참 바쁘게 일하고 훌쩍 떠난 2주간의 유럽 여행, gpt가 많이 도와줬다.

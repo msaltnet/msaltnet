@@ -15,10 +15,15 @@ const groups = series
       <details class="series-group" id={`series-${item.id}`}>
         <summary>
           {item.data.cover_image && (
-            <ResponsiveImage src={item.data.cover_image} alt={item.data.cover_alt ?? ''} class="series-cover" sizes="(max-width: 480px) 72px, 112px" />
+            <ResponsiveImage src={item.data.cover_image} alt={item.data.cover_alt ?? ''} class="series-cover" sizes="(max-width: 480px) clamp(104px, 30vw, 128px), 144px" />
           )}
-          <strong>{item.data.title}</strong>
-          <span class="series-count">{entries.length}편</span>
+          <span class="series-summary-copy">
+            <strong>{item.data.title}</strong>
+            <span class="series-summary-meta">
+              <span class="series-count">{entries.length}편</span>
+              <span class="series-toggle" aria-hidden="true"></span>
+            </span>
+          </span>
           <span class="series-description">{item.data.description}</span>
         </summary>
         <ArticleList posts={entries} />

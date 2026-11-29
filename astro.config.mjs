@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { unified } from '@astrojs/markdown-remark';
 import { defineConfig } from 'astro/config';
 import appFeed from './src/integrations/app-feed.mjs';
 import rehypeResponsiveImages from './src/lib/rehype-responsive-images.mjs';
@@ -16,6 +17,9 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [appFeed()],
   markdown: {
-    remarkPlugins: [remarkKramdownClasses, [remarkResponsiveImageInclude, { images }]],
-    rehypePlugins: [[rehypeResponsiveImages, { images }], rehypeTables] },
+    processor: unified({
+      remarkPlugins: [remarkKramdownClasses, [remarkResponsiveImageInclude, { images }]],
+      rehypePlugins: [[rehypeResponsiveImages, { images }], rehypeTables],
+    }),
+  },
 });

@@ -4,6 +4,7 @@ description: "무료 LLM API를 비교하고, OpenAI에 데이터를 공유하�
 date: "2026-10-06"
 category: ax
 aftertaste: "토큰은 데이터 공유로. 무료에도 교환 조건은 있습니다."
+image: /assets/img/ax-free-llm-apis-free-llm.png
 ---
 
 GPU가 없어서 허덕이는게 벌써 2년 이상 된것 같네요. 2년 전에 당근한 RTX2070을 들고 기뻐하던 저를 이상하게 보던 중학생 판매자가 생각이 납니다. GPU 가격이 내릴 줄 모르고, 메모리까지 합세해서 아주 곤란한 지경입니다.

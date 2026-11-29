@@ -5,6 +5,7 @@ last_modified_at: "2026-08-17T18:26:31+09:00"
 description: "SW를 잘하려면 당연히 추상화를 잘해야하고, 성공하려면 당연히 추상화를 잘해야 한다."
 category: ax
 sidebar_feature: false
+image: /assets/img/image-1.png
 ---
 
 오랜 고민 끝에 까다로운 기술 문제를 추상화해놨더니 너무 추상적이라는 어이 없는 피드백이 있었다.

@@ -5,6 +5,7 @@ date: "2026-10-01"
 category: ax
 series: nanobot
 series_order: 2
+image: /assets/img/ax-nanobot-bot-selection-macbook.webp
 ---
 
 ## OpenClaw 핑계로 맥북 구매
