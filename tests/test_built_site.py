@@ -1,5 +1,6 @@
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import unittest
 
 
@@ -66,8 +67,11 @@ class BuiltSiteTest(unittest.TestCase):
         self.assertNotIn("가끔 적는 생각", html)
         section = html.split('id="article"', 1)[1].split("</section>", 1)[0]
         cards, older = section.split("지난 글", 1)
-        self.assertEqual(cards.count('class="latest-card '), 5)
-        self.assertEqual(cards.count('class="latest-card-image"'), 5)
+        # The five newest posts are cards; a post without an image gets a text-only card.
+        links = re.findall(r'<a class="(latest-card[^"]*)"', cards)
+        self.assertEqual(len(links), 5)
+        self.assertEqual(cards.count('class="latest-card-image"'), sum('latest-card--image' in c for c in links))
+        self.assertGreaterEqual(cards.count('class="latest-card-image"'), 1)
         self.assertIn("/assets/img/optimized/give-and-take-png-", cards)
         self.assertEqual(older.count('href="/article/'), 10)
 
