@@ -6,6 +6,7 @@ category: ax
 series: dots-and-muse
 series_order: 1
 aftertaste: "아직은 꽁자라니 양잿물 정신으로 투쟁하자!"
+image: /assets/img/ax-dots-connected-image-3.webp
 ---
 
 요즘 핫한 dots와 muse를 연결했습니다. 써봐야지하면서도 미뤄오다가 APUSM a.k.a 에이전트 파워 유저 스터디 모임에서 발표하기로 해서 간신히 움직였네요. 나이드니까 움직이는게 쉽지 않네요. 후...

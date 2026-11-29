@@ -92,6 +92,26 @@ class BuiltSiteTest(unittest.TestCase):
         self.assertEqual(meta_by_property.get("twitter:image"), expected_image)
         self.assertEqual(meta_by_name.get("twitter:card"), "summary_large_image")
 
+    def test_article_archive_shows_thumbnails_beside_posts_with_images(self):
+        archive = (SITE / "ax/index.html").read_text(encoding="utf-8")
+        for slug, expected in (
+            ("app-crew-shoulder-to-shoulder", "ax-app-crew-shoulder-to-shoulder-png"),
+            ("free-cloud-compute-for-agents", None),
+        ):
+            with self.subTest(slug=slug):
+                _, separator, tail = archive.partition(f'href="/article/{slug}/"')
+                self.assertTrue(separator, f"Missing archive link for {slug}")
+                row = tail.split("</a>", 1)[0]
+                images = Document(row).images
+                if expected is None:
+                    self.assertEqual(images, [])
+                else:
+                    self.assertEqual(len(images), 1)
+                    self.assertIn(expected, images[0]["src"])
+                    self.assertIn("alt", images[0])
+                    self.assertFalse(images[0]["alt"])
+                    self.assertEqual(images[0]["loading"], "lazy")
+
     def test_project_links_are_preserved_and_safe(self):
         external = {link.get("href"): link for link in self.home.links}
         self.assertTrue(PROJECT_URLS.issubset(external))

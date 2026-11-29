@@ -471,6 +471,21 @@ body > .site-header {
   font-size: 0.92rem;
 }
 
+.article-list a:has(> .article-list-thumbnail) {
+  grid-template-columns: 90px minmax(0, 1fr) 84px;
+}
+
+.article-list-thumbnail {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
 .post-shell {
   max-width: 760px;
   min-height: 75vh;
@@ -669,6 +684,16 @@ body > .site-header {
 
   .article-list span {
     grid-column: 1;
+  }
+
+  .article-list a:has(> .article-list-thumbnail) {
+    grid-template-columns: minmax(0, 1fr) 60px;
+    column-gap: 12px;
+  }
+
+  .article-list-thumbnail {
+    grid-column: 2;
+    grid-row: 1 / span 3;
   }
 
   .post-shell {

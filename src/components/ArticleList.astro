@@ -1,15 +1,25 @@
 ---
+import ResponsiveImage from './ResponsiveImage.astro';
+import { cardImage } from '../lib/content';
 import type { Post } from '../lib/data';
 import { displayDate, isoDate } from '../lib/data';
+import { images } from '../lib/site-data';
 interface Props { posts: Post[] }
 const { posts } = Astro.props;
+const knownImages = new Set(Object.keys(images()));
 ---
 <div class="article-list">
-  {posts.map((post) => (
-    <a href={`/article/${post.id}/`}>
-      <time datetime={isoDate(post.data.date)}>{displayDate(post.data.date)}</time>
-      <strong>{post.data.title}</strong>
-      <span>{post.data.description}</span>
-    </a>
-  ))}
+  {posts.map((post) => {
+    const image = cardImage(post, knownImages);
+    return (
+      <a href={`/article/${post.id}/`}>
+        <time datetime={isoDate(post.data.date)}>{displayDate(post.data.date)}</time>
+        <strong>{post.data.title}</strong>
+        <span>{post.data.description}</span>
+        {image && (
+          <ResponsiveImage src={image} alt="" class="article-list-thumbnail" sizes="(max-width: 480px) 60px, 84px" />
+        )}
+      </a>
+    );
+  })}
 </div>

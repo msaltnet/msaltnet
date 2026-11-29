@@ -6,6 +6,7 @@ category: ax
 series: ax-notes-app
 series_order: 1
 aftertaste: "시간이 갈 수록 개인프로젝트가 빠르게 확장되고 있다. 가속 노화가 온다😭"
+image: /assets/img/ax-ax-notes-app-requirements-first-image-4.webp
 ---
 
 AX Notes 시작할 때, 앱으로 만들어 볼까 했었는데, 앱은 과하다는 생각도 들고 웹으로 다되는데, 앱으로 커버해야 할만한 시나리오도 없어서 안했어요.

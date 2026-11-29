@@ -6,6 +6,7 @@ category: ax
 series: vibe-coding-workflow
 series_order: 1
 aftertaste: "시간이 생각보다 천천히 흐르는 것 같아요."
+image: /assets/img/ax-first-vibe-coding-copilot-payments-redacted.png
 ---
 
 바이브 코딩 시리즈 글의 첫 번째로 과거 회상씬을 넣겠습니다.

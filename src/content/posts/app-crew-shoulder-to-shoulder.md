@@ -5,11 +5,14 @@ date: "2026-11-29"
 category: ax
 series: ax-notes-app
 series_order: 2
+image: /assets/img/ax-app-crew-shoulder-to-shoulder.png
 ---
 
 앱을 Google Play에 올리려면 **12명 이상이 참여한 상태로 14일 이상 비공개 테스트**를 해야 합니다. [지난번에도 베타 테스터를 모집](../dots-ax-notes-beta-testers/)했는데요. 이번에는 조금 다르게 해보려고 합니다.
 
 모르는 분들로 12명을 채우는 방법도 있겠지만, 그렇게 숫자만 채우는 건 싫어유.😭 이름도 모르는 분이 설치만 하고 14일을 버텨주는 것보다, **진짜 인연을 하나 맺고 싶어요.** 거창한 건 아니고, 가벼운 인연이요ㅎ
+
+![alt text](/assets/img/ax-app-crew-shoulder-to-shoulder.png)
 
 ## 이렇게 함께 하면 좋겠어요
 

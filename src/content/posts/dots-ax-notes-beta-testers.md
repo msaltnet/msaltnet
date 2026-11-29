@@ -7,6 +7,7 @@ series: dots-and-muse
 series_order: 3
 aftertaste: "앱은 쪼쪼가 만들었는데, 써주실 분은 제가 찾아야 하네요ㅎ"
 draft: false
+image: /assets/img/ax-dots-ax-notes-beta-testers-play-store-feature.png
 ---
 
 [지난 글](../dots-and-muse-delegated-tasks/)에서 쪼쪼에게 AX Notes 앱 개발을 맡겼다고 했는데요. 후후..그 앱이 Google Play에 등록하고 비공개 테스트를 준비하는 단계까지 왔습니다. 별로 한 것도 없는데. ~~별로 기능도 없음~~
