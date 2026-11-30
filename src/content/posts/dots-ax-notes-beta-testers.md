@@ -6,6 +6,7 @@ category: ax
 series: dots-and-muse
 series_order: 3
 aftertaste: "앱은 쪼쪼가 만들었는데, 써주실 분은 제가 찾아야 하네요ㅎ"
+image: /assets/img/ax-dots-ax-notes-beta-testers-play-store-feature.png
 draft: false
 image: /assets/img/ax-dots-ax-notes-beta-testers-play-store-feature.png
 ---

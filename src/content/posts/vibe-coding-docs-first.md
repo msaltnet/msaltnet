@@ -6,6 +6,7 @@ category: ax
 series: vibe-coding-workflow
 series_order: 2
 aftertaste: "코드는 AI가 많이 써주지만, 무엇을 만들지는 내가 정해야 한다."
+image: /assets/img/ax-vibe-coding-docs-first-claude-usage-reset-meme.webp
 draft: false
 image: /assets/img/ax-vibe-coding-docs-first-claude-usage-reset-meme.webp
 ---
