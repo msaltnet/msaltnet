@@ -6,7 +6,6 @@ category: ax
 aftertaste: "토큰을 아끼는 법보다, 더 많은 일을 가져와야"
 image: /assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png
 draft: false
-image: /assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png
 ---
 
 연초에는 토큰 맥싱이라는 말이 뜨거웠습니다. AI를 많이 써라. 토큰을 많이 쓰는 사람이 일을 잘하는 사람이다. 잠깐이지만, 금방 미쳤다는 반응이 있었고, 토큰 사용량 리더보드가 금방 내려갔쥬.

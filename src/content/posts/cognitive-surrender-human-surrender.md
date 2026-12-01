@@ -6,7 +6,6 @@ category: ax
 aftertaste: "아무리 그래도 요즘은 그냥 포기하고 싶기도..."
 image: /assets/img/ax-cognitive-surrender-human-surrender-threads-cognitive-surrender.png
 draft: false
-image: /assets/img/ax-cognitive-surrender-human-surrender-threads-cognitive-surrender.png
 ---
 
 팔로우하는 스레드 계정에서 인지적 항복에 관한 글을 소개해줘서 저장해두었다가 읽어보았습니다. 올해 5월에 쓴 글인데, 요즘 제가 생각하고 있는 것들과 잘 맞아서 원문도 번역해서 옮기고 몇자 개인적인 생각도 몇자 적어 봅니다.
