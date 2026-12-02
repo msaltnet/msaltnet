@@ -4,8 +4,8 @@ description: "에이전트가 만들고 고치고 심사하는 시대, 우리는
 date: "2026-11-04"
 category: ax
 aftertaste: "아무리 그래도 요즘은 그냥 포기하고 싶기도..."
-draft: false
 image: /assets/img/ax-cognitive-surrender-human-surrender-threads-cognitive-surrender.png
+draft: false
 ---
 
 팔로우하는 스레드 계정에서 인지적 항복에 관한 글을 소개해줘서 저장해두었다가 읽어보았습니다. 올해 5월에 쓴 글인데, 요즘 제가 생각하고 있는 것들과 잘 맞아서 원문도 번역해서 옮기고 몇자 개인적인 생각도 몇자 적어 봅니다.

@@ -4,8 +4,8 @@ description: "에이전트 부대를 꾸리고 일을 확장하면서, 사람의
 date: "2026-10-30"
 category: ax
 aftertaste: "응 선생님만큼 유명하지 않지만, 살포시 묻어가 봅니다"
-draft: false
 image: /assets/img/ax-ai-is-scale-andrew-ng-interview-thread.png
+draft: false
 ---
 
 대AI시대, AI가 사람을 대신할 수 있느냐, 일자리가 줄어드느냐 마느냐를 논하는 것은 다른 사람에게 맡기고, 지금은 일단 **닥치고 확장할 때**라고 생각합니다. ~~일명 닥확~~
