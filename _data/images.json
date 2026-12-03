@@ -299,6 +299,16 @@
     "original_bytes": 100604,
     "optimized_bytes": 70118
   },
+  "/assets/img/ax-somenail-thumbnail-web-app-image.png": {
+    "src": "/assets/img/optimized/ax-somenail-thumbnail-web-app-image-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-somenail-thumbnail-web-app-image-png-800.webp",
+    "social": "/assets/img/optimized/ax-somenail-thumbnail-web-app-image-png-social.jpg",
+    "width": 640,
+    "height": 480,
+    "mobile_width": 640,
+    "original_bytes": 130953,
+    "optimized_bytes": 11934
+  },
   "/assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png": {
     "src": "/assets/img/optimized/ax-value-maxxing-leadership-ai-layoff-backfire-png-1600.webp",
     "mobile": "/assets/img/optimized/ax-value-maxxing-leadership-ai-layoff-backfire-png-800.webp",
