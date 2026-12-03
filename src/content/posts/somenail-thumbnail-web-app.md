@@ -5,7 +5,7 @@ date: "2026-11-30"
 category: ax
 series: ax-notes-app
 series_order: 3
-draft: true
+draft: false
 ---
 
 도구를 만들었어요. **배경색 → 이미지 → 텍스트 → PNG 저장.** 이름은 **Somenail**, 썸네일입니다.ㅎ 저는 AI 생성 이미지보다 기존 이미지가 좋더라구요. 복잡한 사진보다는 오브젝트 하나로 임팩트 퐉! 제가 쓸라구 만들었습니다.😁
@@ -18,7 +18,7 @@ draft: true
 2. 쉽게 금방 만들수 있고 추가 비용 제로 (github pages)
 3. 바이브코딩으로 웹 서비스 만드는 프로세스 파이프 클리닝 또는 도그 푸딩ㅎ
 
-👉 [Somenail 써보기](https://msaltnet.github.io/somenail/)
+👉 [Somenail 써보기](https://somenail.msalt.net/)
 
 ## Somenail - 어떤 심플한 썸네일 생성 도구
 
