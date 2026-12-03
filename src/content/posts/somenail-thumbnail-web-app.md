@@ -20,7 +20,7 @@ draft: false
 
 👉 [Somenail 써보기](https://somenail.msalt.net/)
 
-![어두운 배경에 "딸깍! 썸네일 생성기" 글자와, 마우스를 엄지발가락으로 누르는 컷아웃 사진](/assets/img/ax-somenail-thumbnail-web-app-cover.png)
+![어두운 배경에 "딸깍! 썸네일 생성기" 글자와, 마우스를 엄지발가락으로 누르는 컷아웃 사진](/assets/img/ax-somenail-thumbnail-web-app-cover-2.png)
 
 ## Somenail - 어떤 심플한 썸네일 생성 도구
 

@@ -299,15 +299,15 @@
     "original_bytes": 100604,
     "optimized_bytes": 70118
   },
-  "/assets/img/ax-somenail-thumbnail-web-app-cover.png": {
-    "src": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-png-1600.webp",
-    "mobile": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-png-800.webp",
-    "social": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-png-social.jpg",
-    "width": 640,
-    "height": 480,
-    "mobile_width": 640,
-    "original_bytes": 127507,
-    "optimized_bytes": 12938
+  "/assets/img/ax-somenail-thumbnail-web-app-cover-2.png": {
+    "src": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-800.webp",
+    "social": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 262819,
+    "optimized_bytes": 20984
   },
   "/assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png": {
     "src": "/assets/img/optimized/ax-value-maxxing-leadership-ai-layoff-backfire-png-1600.webp",
