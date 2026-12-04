@@ -5,6 +5,7 @@ date: "2026-11-30"
 category: ax
 series: ax-notes-app
 series_order: 3
+image: /assets/img/ax-somenail-thumbnail-web-app-cover-2.png
 draft: false
 ---
 
