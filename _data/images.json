@@ -809,6 +809,16 @@
     "original_bytes": 9870,
     "optimized_bytes": 10194
   },
+  "/assets/img/somenail.png": {
+    "src": "/assets/img/optimized/somenail-png-1600.webp",
+    "mobile": "/assets/img/optimized/somenail-png-800.webp",
+    "social": "/assets/img/optimized/somenail-png-social.jpg",
+    "width": 512,
+    "height": 512,
+    "mobile_width": 512,
+    "original_bytes": 13791,
+    "optimized_bytes": 5340
+  },
   "/assets/img/thoughts-slotbound-and-self-reflection-business-model-canvas.png": {
     "src": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-1600.webp",
     "mobile": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-800.webp",
