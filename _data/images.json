@@ -329,6 +329,26 @@
     "original_bytes": 202130,
     "optimized_bytes": 73020
   },
+  "/assets/img/ax-vibe-coding-stop-repeating-lincoln-axe.webp": {
+    "src": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 54430,
+    "optimized_bytes": 50864
+  },
+  "/assets/img/ax-vibe-coding-stop-repeating-threads-reply.webp": {
+    "src": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-social.jpg",
+    "width": 1034,
+    "height": 578,
+    "mobile_width": 800,
+    "original_bytes": 36324,
+    "optimized_bytes": 35248
+  },
   "/assets/img/brunch-10-cover.webp": {
     "src": "/assets/img/optimized/brunch-10-cover-webp-1600.webp",
     "mobile": "/assets/img/optimized/brunch-10-cover-webp-800.webp",
