@@ -18,8 +18,8 @@ test('content page footers reach the bottom of short and long viewports', async 
 test('all content menus navigate on narrow screens and retain the current topic', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto('/');
-  const destinations = [['감상문', '/reviews/'], ['생각', '/thoughts/'],
-    ['AX Notes', '/ax/'], ['프로젝트', '/projects/'], ['소개', '/about/'], ['검색', '/search/']];
+  const destinations = [['프로젝트', '/projects/'], ['AX Notes', '/ax/'],
+    ['감상문', '/reviews/'], ['생각', '/thoughts/'], ['소개', '/about/'], ['검색', '/search/']];
   for (const [title, url] of destinations) {
     await page.getByRole('navigation', { name: '주요 메뉴', exact: true }).getByRole('link', { name: title, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${url}$`));
