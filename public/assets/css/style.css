@@ -508,6 +508,16 @@ body > .site-header {
   margin: 0;
 }
 
+.site-footer .footer-links {
+  margin-top: 8px;
+}
+
+.site-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .js [data-reveal] {
   opacity: 0;
   transform: translateY(18px);
