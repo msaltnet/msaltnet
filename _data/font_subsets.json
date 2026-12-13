@@ -1,6 +1,6 @@
 {
   "ibm-plex-sans-kr-400": {
-    "common_bytes": 105944,
+    "common_bytes": 107008,
     "original_bytes": 517652,
     "coverage_complete": true,
     "original_codepoints": 11459,
@@ -10,7 +10,7 @@
     "supplement_bytes": 2568
   },
   "ibm-plex-sans-kr-600": {
-    "common_bytes": 120444,
+    "common_bytes": 121932,
     "original_bytes": 557972,
     "coverage_complete": true,
     "original_codepoints": 11459,
@@ -20,7 +20,7 @@
     "supplement_bytes": 2632
   },
   "noto-serif-kr-400": {
-    "common_bytes": 156648,
+    "common_bytes": 158744,
     "original_bytes": 971428,
     "coverage_complete": true,
     "original_codepoints": 11541,
@@ -30,7 +30,7 @@
     "supplement_bytes": 6400
   },
   "noto-serif-kr-700": {
-    "common_bytes": 160320,
+    "common_bytes": 162644,
     "original_bytes": 1033556,
     "coverage_complete": true,
     "original_codepoints": 11541,

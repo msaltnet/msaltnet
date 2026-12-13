@@ -5,7 +5,8 @@ date: "2026-11-30"
 category: ax
 series: ax-notes-app
 series_order: 3
-draft: true
+image: /assets/img/ax-somenail-thumbnail-web-app-cover-2.png
+draft: false
 ---
 
 도구를 만들었어요. **배경색 → 이미지 → 텍스트 → PNG 저장.** 이름은 **Somenail**, 썸네일입니다.ㅎ 저는 AI 생성 이미지보다 기존 이미지가 좋더라구요. 복잡한 사진보다는 오브젝트 하나로 임팩트 퐉! 제가 쓸라구 만들었습니다.😁
@@ -18,7 +19,9 @@ draft: true
 2. 쉽게 금방 만들수 있고 추가 비용 제로 (github pages)
 3. 바이브코딩으로 웹 서비스 만드는 프로세스 파이프 클리닝 또는 도그 푸딩ㅎ
 
-👉 [Somenail 써보기](https://msaltnet.github.io/somenail/)
+👉 [Somenail 써보기](https://somenail.msalt.net/)
+
+![어두운 배경에 "딸깍! 썸네일 생성기" 글자와, 마우스를 엄지발가락으로 누르는 컷아웃 사진](/assets/img/ax-somenail-thumbnail-web-app-cover-2.png)
 
 ## Somenail - 어떤 심플한 썸네일 생성 도구
 
@@ -39,27 +42,7 @@ draft: true
 
 ### 아키텍처
 
-별로 안 궁금하실 수도 있느데, 살짝 정리했습니다. 서버가 없습니다. **백엔드가 없고**, 빌드된 정적 파일만 GitHub Pages에 올라가 있어요. 추가 비용이 없으요.
-
-```text
- [GitHub 저장소 main]
-        │ push → GitHub Actions (npm test → npm run build)
-        ▼
- [GitHub Pages]  ── HTML/CSS/JS, 폰트, 아이콘 (정적 파일만)
-        │ 최초 1회 로딩 (이후 서비스 워커로 오프라인 동작)
-        ▼
- ┌───────────────────── 브라우저 ─────────────────────┐
- │  React + TypeScript UI                               │
- │      │                                               │
- │  편집 문서 (1280×720 논리 좌표, 요소 배열 = 레이어)  │
- │      │                                               │
- │  Konva 캔버스 ── 드래그·변형·회전 ── PNG 내보내기    │
- │      │                                               │
- │  File/Blob API (사진 디코딩)   IndexedDB (작업 저장) │
- │                                localStorage (최근 설정)│
- └──────────────────────────────────────────────────────┘
-         ✕ 업로드 서버, DB, 로그인, 외부 AI API 없음
-```
+별로 안 궁금하실 수도 있는데, 살짝 정리했습니다. 서버가 없습니다. **백엔드가 없고**, 빌드된 정적 파일만 GitHub Pages에 올라가 있어요. 추가 비용이 없으요.
 
 - **UI**: React + TypeScript, 빌드는 Vite
 - **캔버스**: Konva + react-konva로 드래그, 크기 조절, 레이어, PNG 내보내기

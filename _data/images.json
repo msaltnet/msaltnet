@@ -299,6 +299,16 @@
     "original_bytes": 100604,
     "optimized_bytes": 70118
   },
+  "/assets/img/ax-somenail-thumbnail-web-app-cover-2.png": {
+    "src": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-800.webp",
+    "social": "/assets/img/optimized/ax-somenail-thumbnail-web-app-cover-2-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 262819,
+    "optimized_bytes": 20984
+  },
   "/assets/img/ax-value-maxxing-leadership-ai-layoff-backfire.png": {
     "src": "/assets/img/optimized/ax-value-maxxing-leadership-ai-layoff-backfire-png-1600.webp",
     "mobile": "/assets/img/optimized/ax-value-maxxing-leadership-ai-layoff-backfire-png-800.webp",
@@ -318,6 +328,26 @@
     "mobile_width": 800,
     "original_bytes": 202130,
     "optimized_bytes": 73020
+  },
+  "/assets/img/ax-vibe-coding-stop-repeating-lincoln-axe.webp": {
+    "src": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 54430,
+    "optimized_bytes": 50864
+  },
+  "/assets/img/ax-vibe-coding-stop-repeating-threads-reply.webp": {
+    "src": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-stop-repeating-threads-reply-webp-social.jpg",
+    "width": 1034,
+    "height": 578,
+    "mobile_width": 800,
+    "original_bytes": 36324,
+    "optimized_bytes": 35248
   },
   "/assets/img/brunch-10-cover.webp": {
     "src": "/assets/img/optimized/brunch-10-cover-webp-1600.webp",
@@ -799,6 +829,16 @@
     "original_bytes": 9870,
     "optimized_bytes": 10194
   },
+  "/assets/img/somenail.png": {
+    "src": "/assets/img/optimized/somenail-png-1600.webp",
+    "mobile": "/assets/img/optimized/somenail-png-800.webp",
+    "social": "/assets/img/optimized/somenail-png-social.jpg",
+    "width": 512,
+    "height": 512,
+    "mobile_width": 512,
+    "original_bytes": 13791,
+    "optimized_bytes": 5340
+  },
   "/assets/img/thoughts-slotbound-and-self-reflection-business-model-canvas.png": {
     "src": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-1600.webp",
     "mobile": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-800.webp",
@@ -828,6 +868,16 @@
     "mobile_width": 789,
     "original_bytes": 128583,
     "optimized_bytes": 35482
+  },
+  "/assets/img/thoughts-the-glaciers-are-melting-pole.png": {
+    "src": "/assets/img/optimized/thoughts-the-glaciers-are-melting-pole-png-1600.webp",
+    "mobile": "/assets/img/optimized/thoughts-the-glaciers-are-melting-pole-png-800.webp",
+    "social": "/assets/img/optimized/thoughts-the-glaciers-are-melting-pole-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 1375109,
+    "optimized_bytes": 41926
   },
   "/assets/img/tviewer.webp": {
     "src": "/assets/img/optimized/tviewer-webp-1600.webp",
