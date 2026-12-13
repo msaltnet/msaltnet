@@ -24,6 +24,7 @@ category: reviews
 - `sidebar_feature: true` — 홈 사이드바에 글 전문을 표시합니다. 한 편만 지정할 수 있으며 두 편 이상이면 빌드가 실패합니다.
 - `series: <id>`와 `series_order: 1` — 연재로 묶을 때 함께 씁니다. 연재는 `src/content/series/<id>.md`(`title`, `description`)로 만듭니다.
 - `draft: true` — 목록·sitemap·feed·llms.txt·검색·앱 피드에서 모두 제외합니다.
+- `noindex: true` — 글은 공개하되 검색엔진 노출만 막습니다. 글 페이지에 `noindex, follow`를 붙이고 sitemap·llms.txt·사이트 검색에서 뺍니다. 분류 목록·홈 사이드바·feed·앱 피드에는 그대로 나옵니다. 인용 위주이거나 짧은 글에 씁니다.
 
 허용되지 않은 분류, 없는 연재, 순서 누락·중복, 잘못된 slug는 빌드 오류입니다.
 

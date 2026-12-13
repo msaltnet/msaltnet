@@ -24,11 +24,13 @@ def _front_matter(text):
     return front
 
 
-def posts(include_drafts=False):
+def posts(include_drafts=False, indexable_only=False):
     result = []
     for path in sorted(POSTS.glob("*.md")):
         front = _front_matter(path.read_text(encoding="utf-8"))
         if front.get("draft") == "true" and not include_drafts:
+            continue
+        if indexable_only and front.get("noindex") == "true":
             continue
         result.append(Post(path.stem, front["date"], path, front))
     return result

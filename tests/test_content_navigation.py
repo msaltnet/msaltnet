@@ -7,8 +7,9 @@ from posts import posts
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / '_site'
-MENU = [('감상문', '/reviews/'), ('생각', '/thoughts/'),
-        ('AX Notes', '/ax/'), ('프로젝트', '/projects/'), ('소개', '/about/'), ('검색', '/search/')]
+MENU = [('프로젝트', '/projects/'), ('AX Notes', '/ax/'),
+        ('감상문', '/reviews/'), ('생각', '/thoughts/'), ('소개', '/about/'), ('검색', '/search/')]
+TOPICS = ['/reviews/', '/thoughts/', '/ax/']
 
 
 class Navigation(HTMLParser):
@@ -55,7 +56,7 @@ class ContentNavigationTest(unittest.TestCase):
 
     def test_every_article_is_discoverable_in_exactly_one_topic(self):
         discovered = []
-        for _, url in MENU[:3]:
+        for url in TOPICS:
             page = self.page(url)
             articles = [a['href'] for a in page.links if a.get('href', '').startswith('/article/')]
             self.assertTrue(articles, f'Empty topic: {url}')
@@ -74,13 +75,14 @@ class ContentNavigationTest(unittest.TestCase):
     def test_search_index_covers_only_published_articles(self):
         entry = json.loads((SITE / 'pagefind/pagefind-entry.json').read_text(encoding='utf-8'))
         indexed = sum(language['page_count'] for language in entry['languages'].values())
-        self.assertEqual(indexed, len(posts()))
+        self.assertEqual(indexed, len(posts(indexable_only=True)))
         search = (SITE / 'search/index.html').read_text(encoding='utf-8')
         self.assertIn('/pagefind/pagefind-ui.js', search)
         self.assertIn('noindex', search)
         for post in posts():
             article = (SITE / 'article' / post.slug / 'index.html').read_text(encoding='utf-8')
-            self.assertEqual(article.count('data-pagefind-body'), 1, post.slug)
+            expected = 0 if post.front.get('noindex') == 'true' else 1
+            self.assertEqual(article.count('data-pagefind-body'), expected, post.slug)
 
     def test_former_ai_development_address_moves_to_ax_notes(self):
         html = (SITE / 'ai-development/index.html').read_text(encoding='utf-8')
