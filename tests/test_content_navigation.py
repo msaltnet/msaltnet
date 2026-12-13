@@ -74,13 +74,14 @@ class ContentNavigationTest(unittest.TestCase):
     def test_search_index_covers_only_published_articles(self):
         entry = json.loads((SITE / 'pagefind/pagefind-entry.json').read_text(encoding='utf-8'))
         indexed = sum(language['page_count'] for language in entry['languages'].values())
-        self.assertEqual(indexed, len(posts()))
+        self.assertEqual(indexed, len(posts(indexable_only=True)))
         search = (SITE / 'search/index.html').read_text(encoding='utf-8')
         self.assertIn('/pagefind/pagefind-ui.js', search)
         self.assertIn('noindex', search)
         for post in posts():
             article = (SITE / 'article' / post.slug / 'index.html').read_text(encoding='utf-8')
-            self.assertEqual(article.count('data-pagefind-body'), 1, post.slug)
+            expected = 0 if post.front.get('noindex') == 'true' else 1
+            self.assertEqual(article.count('data-pagefind-body'), expected, post.slug)
 
     def test_former_ai_development_address_moves_to_ax_notes(self):
         html = (SITE / 'ai-development/index.html').read_text(encoding='utf-8')

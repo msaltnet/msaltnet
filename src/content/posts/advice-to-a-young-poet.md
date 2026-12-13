@@ -4,6 +4,7 @@ date: "2026-08-10"
 description: "때때로 검색과 댓글의 성급한 해답 말고, 온전히 내 자신의 해답이 필요하다."
 category: thoughts
 sidebar_feature: true
+noindex: true
 ---
 
 > 마음속의 풀리지 않는 모든 문제들에 대해  
