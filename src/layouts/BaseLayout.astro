@@ -32,6 +32,9 @@ const { seo, bodyClass = '', robots = 'index, follow, max-image-preview:large' }
   height="0" width="0" class="gtm-frame" title="Google Tag Manager"></iframe></noscript>
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
   <slot />
-  <footer class="site-footer"><p>&copy; {new Date().getFullYear()} 맛소금</p></footer>
+  <footer class="site-footer">
+    <p>&copy; {new Date().getFullYear()} 맛소금</p>
+    <p class="footer-links"><a href="/about/">소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="mailto:msalt.net.help@gmail.com">문의</a></p>
+  </footer>
 </body>
 </html>
