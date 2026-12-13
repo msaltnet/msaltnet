@@ -58,7 +58,7 @@ class SearchDiscoveryTest(unittest.TestCase):
         urls = [node.text for node in tree.findall("s:url/s:loc", NS)]
         expected = {ORIGIN + "/"}
         expected.update(ORIGIN + path for path in ['/reviews/', '/thoughts/', '/ax/', '/projects/', '/about/'])
-        expected.update(ORIGIN + "/article/" + post.slug + "/" for post in posts())
+        expected.update(ORIGIN + "/article/" + post.slug + "/" for post in posts(indexable_only=True))
         self.assertEqual(set(urls), expected)
         self.assertEqual(len(urls), len(set(urls)))
         for url in urls:
@@ -75,7 +75,10 @@ class SearchDiscoveryTest(unittest.TestCase):
                 self.assertEqual(canonical, [f"{ORIGIN}/article/{slug}/"])
                 self.assertEqual(page.meta.get("author"), "맛소금")
                 self.assertTrue(page.meta.get("description"))
-                self.assertIn("max-image-preview:large", page.meta.get("robots", ""))
+                if source.front.get("noindex") == "true":
+                    self.assertEqual(page.meta.get("robots"), "noindex, follow")
+                else:
+                    self.assertIn("max-image-preview:large", page.meta.get("robots", ""))
                 self.assertEqual(page.meta.get("og:type"), "article")
                 self.assertTrue(page.meta.get("og:image", "").startswith(ORIGIN + "/"))
                 articles = [item for item in page.structured if item.get("@type") == "BlogPosting"]
@@ -113,6 +116,9 @@ class SearchDiscoveryTest(unittest.TestCase):
         self.assertNotIn("{%", text)
         for source in posts():
             url = f"{ORIGIN}/article/{source.slug}/"
+            if source.front.get("noindex") == "true":
+                self.assertNotIn(f"]({url})", text)
+                continue
             self.assertIn(f"]({url})", text)
             self.assertIn(source.date, text)
         projects = (ROOT / "_data/projects.yml").read_text(encoding="utf-8")

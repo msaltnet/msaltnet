@@ -19,6 +19,7 @@ const posts = defineCollection({
     aftertaste: z.string().min(1).optional(),
     sidebar_feature: z.boolean().default(false),
     draft: z.boolean().default(false),
+    noindex: z.boolean().default(false),
   }).strict(),
 });
 
