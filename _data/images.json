@@ -659,6 +659,46 @@
     "original_bytes": 1038622,
     "optimized_bytes": 66560
   },
+  "/assets/img/choi-kang-rok-sesame-tofu-book-rating.png": {
+    "src": "/assets/img/optimized/choi-kang-rok-sesame-tofu-book-rating-png-1600.webp",
+    "mobile": "/assets/img/optimized/choi-kang-rok-sesame-tofu-book-rating-png-800.webp",
+    "social": "/assets/img/optimized/choi-kang-rok-sesame-tofu-book-rating-png-social.jpg",
+    "width": 1552,
+    "height": 1137,
+    "mobile_width": 800,
+    "original_bytes": 434910,
+    "optimized_bytes": 90176
+  },
+  "/assets/img/choi-kang-rok-sesame-tofu-chef.png": {
+    "src": "/assets/img/optimized/choi-kang-rok-sesame-tofu-chef-png-1600.webp",
+    "mobile": "/assets/img/optimized/choi-kang-rok-sesame-tofu-chef-png-800.webp",
+    "social": "/assets/img/optimized/choi-kang-rok-sesame-tofu-chef-png-social.jpg",
+    "width": 957,
+    "height": 707,
+    "mobile_width": 800,
+    "original_bytes": 750127,
+    "optimized_bytes": 59282
+  },
+  "/assets/img/choi-kang-rok-sesame-tofu-interview.png": {
+    "src": "/assets/img/optimized/choi-kang-rok-sesame-tofu-interview-png-1600.webp",
+    "mobile": "/assets/img/optimized/choi-kang-rok-sesame-tofu-interview-png-800.webp",
+    "social": "/assets/img/optimized/choi-kang-rok-sesame-tofu-interview-png-social.jpg",
+    "width": 1600,
+    "height": 908,
+    "mobile_width": 800,
+    "original_bytes": 1007133,
+    "optimized_bytes": 60564
+  },
+  "/assets/img/choi-kang-rok-sesame-tofu-publishing.png": {
+    "src": "/assets/img/optimized/choi-kang-rok-sesame-tofu-publishing-png-1600.webp",
+    "mobile": "/assets/img/optimized/choi-kang-rok-sesame-tofu-publishing-png-800.webp",
+    "social": "/assets/img/optimized/choi-kang-rok-sesame-tofu-publishing-png-social.jpg",
+    "width": 1600,
+    "height": 970,
+    "mobile_width": 800,
+    "original_bytes": 947403,
+    "optimized_bytes": 60680
+  },
   "/assets/img/climatebook.webp": {
     "src": "/assets/img/optimized/climatebook-webp-1600.webp",
     "mobile": "/assets/img/optimized/climatebook-webp-800.webp",
