@@ -201,7 +201,7 @@ body > .site-header {
 }
 
 .project-stories p a,
-.page-shell .post-content a {
+.post-content a {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;

@@ -37,6 +37,20 @@ test('all content menus navigate on narrow screens and retain the current topic'
   await expect(page).toHaveURL(/\/ax\/$/);
 });
 
+test('article links are distinguishable from surrounding text', async ({ page }) => {
+  await page.goto('/article/choi-kang-rok-sesame-tofu/');
+  const content = page.locator('.post-content');
+  const links = [
+    content.getByRole('link', { name: '요리를 한다는 것 - 독후감' }),
+    content.getByRole('link', { name: /송길영 작가 1부/ }),
+  ];
+  const bodyColor = await content.evaluate((element) => getComputedStyle(element).color);
+  for (const link of links) {
+    await expect(link).toHaveCSS('text-decoration-line', 'underline');
+    await expect(link).not.toHaveCSS('color', bodyColor);
+  }
+});
+
 async function expectProjectCardsToHaveOneHeight(page, expectedHeight) {
   const heights = await page.locator('.project-card').evaluateAll((cards) =>
     cards.map((card) => card.getBoundingClientRect().height),
