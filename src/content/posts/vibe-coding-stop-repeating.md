@@ -4,7 +4,7 @@ description: "같은 피드백을 반복하고 있다면 프롬프트가 아니�
 date: "2026-12-07"
 category: ax
 series: vibe-coding-workflow
-series_order: 4
+series_order: 3
 aftertaste: "고수는 지시를 잘하는 사람이 아니라, 같은 지시를 다시 할 필요가 없게 만드는 사람이다."
 image: /assets/img/ax-vibe-coding-stop-repeating-lincoln-axe.webp
 draft: false

@@ -1,6 +1,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import json
+import re
 import unittest
 from posts import posts
 
@@ -91,12 +92,19 @@ class ContentNavigationTest(unittest.TestCase):
         self.assertIn('noindex', html)
         self.assertNotIn('https://msalt.net/ai-development/', (SITE / 'sitemap.xml').read_text(encoding='utf-8'))
 
-    def test_ax_notes_series_expand_in_place_in_authored_order(self):
+    def test_ax_notes_series_expand_in_place_newest_first(self):
         html = (SITE / 'ax/index.html').read_text(encoding='utf-8')
-        block = html.split('<details class="series-group" id="series-nanobot">', 1)[1].split('</details>', 1)[0]
-        order = ['nanobot-requirements-first', 'nanobot-bot-selection', 'nanobot-ubuntu-setup', 'nanobot-telegram']
-        positions = [block.index(f'/article/{slug}/') for slug in order]
-        self.assertEqual(positions, sorted(positions))
+        groups = {}
+        for post in sorted(posts(), key=lambda post: post.date, reverse=True):
+            if post.front.get('category') == 'ax' and post.front.get('series'):
+                groups.setdefault(post.front['series'], []).append(post)
+        blocks = re.findall(r'<details class="series-group" id="series-([^"]+)">(.*?)</details>', html, re.S)
+        self.assertCountEqual([key for key, _ in blocks], groups.keys())
+        dates = [groups[key][0].date for key, _ in blocks]
+        self.assertEqual(dates, sorted(dates, reverse=True))
+        for key, block in blocks:
+            self.assertEqual(re.findall(r'href="/article/([^/]+)/"', block),
+                             [post.slug for post in groups[key]], key)
         self.assertFalse((SITE / 'series').exists())
         article = (SITE / 'article/nanobot-telegram/index.html').read_text(encoding='utf-8')
         self.assertIn('href="/ax/#series-nanobot"', article)

@@ -1,12 +1,14 @@
 ---
 import ArticleList from './ArticleList.astro';
 import ResponsiveImage from './ResponsiveImage.astro';
-import { seriesEntries, type Post, type Series } from '../lib/data';
+import type { Post, Series } from '../lib/data';
 interface Props { series: Series[]; posts: Post[] }
 const { series, posts } = Astro.props;
+// Keep the newest-first order of published posts, independent of episode numbers.
 const groups = series
-  .map((item) => ({ item, entries: seriesEntries(posts, item.id) }))
-  .filter(({ entries }) => entries.length > 0);
+  .map((item) => ({ item, entries: posts.filter((post) => post.data.series === item.id) }))
+  .filter(({ entries }) => entries.length > 0)
+  .sort((a, b) => b.entries[0].data.date.localeCompare(a.entries[0].data.date));
 ---
 {groups.length > 0 && (
   <section class="series-index" aria-labelledby="series-title">
