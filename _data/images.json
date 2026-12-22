@@ -329,6 +329,36 @@
     "original_bytes": 202130,
     "optimized_bytes": 73020
   },
+  "/assets/img/ax-vibe-coding-github-issue-pr-issue-queue.png": {
+    "src": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-issue-queue-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-issue-queue-png-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-issue-queue-png-social.jpg",
+    "width": 1177,
+    "height": 977,
+    "mobile_width": 800,
+    "original_bytes": 99059,
+    "optimized_bytes": 58006
+  },
+  "/assets/img/ax-vibe-coding-github-issue-pr-socks-and-sandals.png": {
+    "src": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-socks-and-sandals-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-socks-and-sandals-png-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-socks-and-sandals-png-social.jpg",
+    "width": 948,
+    "height": 492,
+    "mobile_width": 800,
+    "original_bytes": 112823,
+    "optimized_bytes": 65630
+  },
+  "/assets/img/ax-vibe-coding-github-issue-pr-torvalds.png": {
+    "src": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-torvalds-png-1600.webp",
+    "mobile": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-torvalds-png-800.webp",
+    "social": "/assets/img/optimized/ax-vibe-coding-github-issue-pr-torvalds-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 360862,
+    "optimized_bytes": 31046
+  },
   "/assets/img/ax-vibe-coding-stop-repeating-lincoln-axe.webp": {
     "src": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-1600.webp",
     "mobile": "/assets/img/optimized/ax-vibe-coding-stop-repeating-lincoln-axe-webp-800.webp",
