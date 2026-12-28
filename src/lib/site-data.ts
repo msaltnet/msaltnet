@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 
 export type NavItem = { key: string; title: string; url: string; description?: string };
-export type Project = { title: string; label: string; description: string; url: string; image: string; alt: string };
+export type Project = { title: string; label: string; description: string; url: string; image: string; alt: string; story?: string; source?: string };
 export type ImageAsset = {
   src: string; mobile: string; social: string; width: number; height: number; mobile_width: number;
 };
