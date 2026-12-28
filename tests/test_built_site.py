@@ -127,6 +127,25 @@ class BuiltSiteTest(unittest.TestCase):
                 {"noopener", "noreferrer"},
             )
 
+    def test_profile_points_to_the_nanobot_series_in_both_languages(self):
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertNotIn("nanobot.msalt.net", profile)
+        self.assertEqual(profile.count("(https://msalt.net/ax/#series-nanobot)"), 2)
+        ax = Document((SITE / "ax/index.html").read_text(encoding="utf-8"))
+        self.assertIn("series-nanobot", ax.ids)
+
+    def test_somenail_links_on_home_and_projects(self):
+        story = "/article/somenail-thumbnail-web-app/"
+        self.assertTrue((SITE / story.strip("/") / "index.html").is_file())
+        projects = Document((SITE / "projects/index.html").read_text(encoding="utf-8"))
+        for page in (self.home, projects):
+            links = {link.get("aria-label"): link for link in page.links}
+            self.assertIn("https://somenail.msalt.net", [link.get("href") for link in page.links])
+            self.assertEqual(links["Somenail 제작기 읽기"]["href"], story)
+            code = links["Somenail 코드 보기"]
+            self.assertEqual(code["href"], "https://github.com/msaltnet/somenail")
+            self.assertEqual(set(code["rel"].split()), {"noopener", "noreferrer"})
+
     def test_images_have_alternative_text(self):
         project_images = [
             image

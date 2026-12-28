@@ -273,3 +273,21 @@ test('AX Notes series open in place and a post links back to its open series', a
   await expect(page).toHaveURL(/\/ax\/#series-nanobot$/);
   await expect(page.locator('#series-nanobot')).toHaveAttribute('open', '');
 });
+
+test('Somenail offers three separate keyboard destinations', async ({ page }) => {
+  for (const width of [320, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    for (const path of ['/', '/projects/']) {
+      await page.goto(path);
+      const app = page.locator('a.project-card[href="https://somenail.msalt.net"]');
+      await app.focus();
+      for (const name of ['Somenail 제작기 읽기', 'Somenail 코드 보기']) {
+        await page.keyboard.press('Tab');
+        const link = page.getByRole('link', { name });
+        await expect(link).toBeFocused();
+        await expect(link).toBeInViewport();
+      }
+      await expect(app.locator('a')).toHaveCount(0);
+    }
+  }
+});
