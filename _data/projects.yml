@@ -20,8 +20,6 @@
   label: "Web App"
   description: "브라우저에서 바로 만드는 썸네일 스튜디오"
   url: "https://somenail.msalt.net"
-  story: "/article/somenail-thumbnail-web-app/"
-  source: "https://github.com/msaltnet/somenail"
   image: "/assets/img/somenail.png"
   alt: "Somenail 썸네일 스튜디오의 손톱 모양 앱 아이콘"
 - title: "드림캠프 - 스마트 RC카 만들기"

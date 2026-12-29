@@ -298,29 +298,6 @@ body > .site-header {
     transform 180ms ease;
 }
 
-.project-list > div {
-  min-width: 0;
-}
-
-.project-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0 18px;
-  padding-inline: 12px;
-  border: 1px solid var(--line);
-  border-top: 0;
-  background: var(--surface);
-}
-
-.project-links a {
-  padding-block: 9px;
-  color: var(--accent);
-  font-size: 0.84rem;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .project-card:hover {
   border-color: var(--accent);
   box-shadow: 0 10px 24px rgba(29, 36, 31, 0.1);

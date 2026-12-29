@@ -4,21 +4,13 @@ import { projects } from '../lib/site-data';
 ---
 <div class="project-list">
   {projects().map((project) => (
-    <div>
-      <a class="project-card" href={project.url} target="_blank" rel="noopener noreferrer">
-        <ResponsiveImage src={project.image} alt={project.alt} class="project-card-image" sizes="160px" />
-        <span class="project-card-copy">
-          <span class="project-label">{project.label}</span>
-          <strong>{project.title}</strong>
-          <span>{project.description}</span>
-        </span>
-      </a>
-      {(project.story || project.source) && (
-        <div class="project-links">
-          {project.story && <a href={project.story} aria-label={`${project.title} 제작기 읽기`}>제작기 읽기</a>}
-          {project.source && <a href={project.source} aria-label={`${project.title} 코드 보기`} target="_blank" rel="noopener noreferrer">코드 보기</a>}
-        </div>
-      )}
-    </div>
+    <a class="project-card" href={project.url} target="_blank" rel="noopener noreferrer">
+      <ResponsiveImage src={project.image} alt={project.alt} class="project-card-image" sizes="160px" />
+      <span class="project-card-copy">
+        <span class="project-label">{project.label}</span>
+        <strong>{project.title}</strong>
+        <span>{project.description}</span>
+      </span>
+    </a>
   ))}
 </div>

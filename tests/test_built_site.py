@@ -134,17 +134,13 @@ class BuiltSiteTest(unittest.TestCase):
         ax = Document((SITE / "ax/index.html").read_text(encoding="utf-8"))
         self.assertIn("series-nanobot", ax.ids)
 
-    def test_somenail_links_on_home_and_projects(self):
-        story = "/article/somenail-thumbnail-web-app/"
-        self.assertTrue((SITE / story.strip("/") / "index.html").is_file())
+    def test_somenail_has_only_the_app_link_on_project_cards(self):
         projects = Document((SITE / "projects/index.html").read_text(encoding="utf-8"))
         for page in (self.home, projects):
-            links = {link.get("aria-label"): link for link in page.links}
-            self.assertIn("https://somenail.msalt.net", [link.get("href") for link in page.links])
-            self.assertEqual(links["Somenail 제작기 읽기"]["href"], story)
-            code = links["Somenail 코드 보기"]
-            self.assertEqual(code["href"], "https://github.com/msaltnet/somenail")
-            self.assertEqual(set(code["rel"].split()), {"noopener", "noreferrer"})
+            cards = [link for link in page.links if "project-card" in link.get("class", "").split()]
+            self.assertEqual([card.get("href") for card in cards].count("https://somenail.msalt.net"), 1)
+            for link in page.links:
+                self.assertNotIn(link.get("aria-label"), ("Somenail 제작기 읽기", "Somenail 코드 보기"))
 
     def test_images_have_alternative_text(self):
         project_images = [
