@@ -909,6 +909,36 @@
     "original_bytes": 13791,
     "optimized_bytes": 5340
   },
+  "/assets/img/thoughts-making-a-living-with-software-calculator-search.png": {
+    "src": "/assets/img/optimized/thoughts-making-a-living-with-software-calculator-search-png-1600.webp",
+    "mobile": "/assets/img/optimized/thoughts-making-a-living-with-software-calculator-search-png-800.webp",
+    "social": "/assets/img/optimized/thoughts-making-a-living-with-software-calculator-search-png-social.jpg",
+    "width": 1496,
+    "height": 1140,
+    "mobile_width": 800,
+    "original_bytes": 202500,
+    "optimized_bytes": 78246
+  },
+  "/assets/img/thoughts-making-a-living-with-software-cover.png": {
+    "src": "/assets/img/optimized/thoughts-making-a-living-with-software-cover-png-1600.webp",
+    "mobile": "/assets/img/optimized/thoughts-making-a-living-with-software-cover-png-800.webp",
+    "social": "/assets/img/optimized/thoughts-making-a-living-with-software-cover-png-social.jpg",
+    "width": 1024,
+    "height": 768,
+    "mobile_width": 800,
+    "original_bytes": 285212,
+    "optimized_bytes": 26808
+  },
+  "/assets/img/thoughts-making-a-living-with-software-v-model.png": {
+    "src": "/assets/img/optimized/thoughts-making-a-living-with-software-v-model-png-1600.webp",
+    "mobile": "/assets/img/optimized/thoughts-making-a-living-with-software-v-model-png-800.webp",
+    "social": "/assets/img/optimized/thoughts-making-a-living-with-software-v-model-png-social.jpg",
+    "width": 1280,
+    "height": 853,
+    "mobile_width": 800,
+    "original_bytes": 1075780,
+    "optimized_bytes": 140530
+  },
   "/assets/img/thoughts-slotbound-and-self-reflection-business-model-canvas.png": {
     "src": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-1600.webp",
     "mobile": "/assets/img/optimized/thoughts-slotbound-and-self-reflection-business-model-canvas-png-800.webp",
