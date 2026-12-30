@@ -4,7 +4,7 @@ description: "필요한 앱은 뚝딱 만들어 쓰는 재미가 쏠쏠합니다
 date: "2026-12-29"
 category: thoughts
 image: /assets/img/thoughts-making-a-living-with-software-cover.png
-draft: true
+draft: false
 ---
 
 얼마 전에 [썸네일 만드는 웹 앱](/article/somenail-thumbnail-web-app/)을 하나 만들었습니다. 배경색 고르고, 사진 한 장 올리고, 글자 몇 자 적어서 저장하면 끝. 딱 제가 필요한 만큼만 만들었어요. 여기 글 썸네일 만들때 쓰려고 만듬;
